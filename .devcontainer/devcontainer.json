@@ -26,7 +26,7 @@
 		"ghcr.io/devcontainers/features/python:1": {
 			"version": "3.12"
 		},
-		"ghcr.io/devcontainers/features/ruby:1": {
+		"ghcr.io/devcontainers/features/ruby:2": {
 			"version": "3.3"
 		},
 		"ghcr.io/dhoeric/features/flyctl:1": {
